@@ -1,0 +1,137 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/astro/Header.astro';
+import Footer from '../components/astro/Footer.astro';
+---
+
+<Layout title="About — ZeroRedact" description="Learn about ZeroRedact's mission to provide privacy-first, secure document redaction tools.">
+  <Header />
+  <main class="about-container">
+    <div class="about-content">
+      <h1>About ZeroRedact</h1>
+      
+      <section class="mission">
+        <h2>Our Mission</h2>
+        <p>
+          At ZeroRedact, we believe that basic document privacy should be a fundamental right, not a premium feature. 
+          Our mission is to provide accessible, completely secure tools that empower anyone to protect their sensitive information without relying on third-party servers.
+        </p>
+      </section>
+
+      <section class="how-it-works">
+        <h2>How It Works</h2>
+        <p>
+          Traditional online PDF editors require you to upload your files to their servers. This means your sensitive data travels across the internet and sits on someone else's hard drive. 
+        </p>
+        <p>
+          ZeroRedact flips this model. We leverage modern web technologies to bring the redaction engine directly into your browser. When you use ZeroRedact, the processing happens entirely on your own device.
+        </p>
+        <div class="features-grid">
+          <div class="feature">
+            <h3>Zero Uploads</h3>
+            <p>Your files never leave your computer. No servers, no transit risks.</p>
+          </div>
+          <div class="feature">
+            <h3>True Redaction</h3>
+            <p>We don't just draw black boxes. We permanently destroy the underlying text data.</p>
+          </div>
+          <div class="feature">
+            <h3>Metadata Scrubbing</h3>
+            <p>We automatically clean hidden document properties that could leak information.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="open-source">
+        <h2>Our Commitment</h2>
+        <p>
+          We are committed to transparency and security. By building our tools to run entirely client-side, we mathematically eliminate the possibility of a server-side data breach on our end. What happens on your device, stays on your device.
+        </p>
+      </section>
+
+      <section class="contact">
+        <h2>Get in Touch</h2>
+        <p>
+          Have questions, feedback, or found a bug? We'd love to hear from you. 
+          Reach out to us at <a href="mailto:hello@zeroredact.com">hello@zeroredact.com</a>.
+        </p>
+      </section>
+    </div>
+  </main>
+  <Footer />
+</Layout>
+
+<style>
+  .about-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: var(--space-12) var(--space-4);
+  }
+
+  .about-content h1 {
+    font-size: clamp(2.5rem, 6vw, 4rem);
+    margin-bottom: var(--space-8);
+    text-align: center;
+    background: linear-gradient(135deg, #fff 0%, #a5a5b4 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  section {
+    margin-bottom: var(--space-12);
+  }
+
+  h2 {
+    font-size: 2rem;
+    color: var(--color-text);
+    margin-bottom: var(--space-4);
+  }
+
+  p {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    color: var(--color-text-muted);
+    margin-bottom: var(--space-4);
+  }
+
+  .features-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-6);
+    margin-top: var(--space-8);
+  }
+
+  @media (min-width: 768px) {
+    .features-grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+
+  .feature {
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    padding: var(--space-6);
+    border-radius: var(--radius-lg);
+  }
+
+  .feature h3 {
+    font-size: 1.2rem;
+    color: var(--color-primary);
+    margin-bottom: var(--space-2);
+  }
+
+  .feature p {
+    font-size: 0.95rem;
+    margin-bottom: 0;
+  }
+
+  .contact a {
+    color: var(--color-primary);
+    text-decoration: none;
+    font-weight: 500;
+  }
+
+  .contact a:hover {
+    text-decoration: underline;
+  }
+</style>

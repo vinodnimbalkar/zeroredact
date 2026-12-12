@@ -1,0 +1,16 @@
+{
+  "name": "ZeroRedact",
+  "short_name": "ZeroRedact",
+  "description": "Privacy-first document redaction. Files never leave your browser.",
+  "start_url": "/app",
+  "display": "standalone",
+  "background_color": "#050508",
+  "theme_color": "#7c5cff",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

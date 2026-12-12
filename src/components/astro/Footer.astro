@@ -1,0 +1,167 @@
+---
+---
+<footer class="footer">
+  <div class="footer-top-border"></div>
+  <div class="container footer-content">
+    <div class="footer-brand">
+      <a href="/" class="logo">
+        <svg class="shield-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+        </svg>
+        <span class="wordmark">ZeroRedact</span>
+      </a>
+      <p class="privacy-statement">
+        Your files never leave your browser. Zero uploads. Zero tracking. Zero risk.
+      </p>
+    </div>
+    
+    <div class="footer-columns">
+      <div class="footer-col">
+        <h3 class="col-title">Product</h3>
+        <ul class="col-links">
+          <li><a href="/app">App</a></li>
+          <li><a href="/#features">Features</a></li>
+          <li><a href="/pricing">Pricing</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-col">
+        <h3 class="col-title">Resources</h3>
+        <ul class="col-links">
+          <li><a href="/blog">Blog</a></li>
+          <li><a href="/docs">Documentation</a></li>
+          <li><a href="/#faq">FAQ</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-col">
+        <h3 class="col-title">Legal</h3>
+        <ul class="col-links">
+          <li><a href="/privacy">Privacy Policy</a></li>
+          <li><a href="/terms">Terms of Service</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  
+  <div class="container footer-bottom">
+    <p class="copyright">&copy; {new Date().getFullYear()} ZeroRedact. All rights reserved.</p>
+  </div>
+</footer>
+
+<style>
+  .footer {
+    background-color: var(--color-bg-secondary, #111111);
+    position: relative;
+    padding-top: var(--space-12, 3rem);
+    padding-bottom: var(--space-8, 2rem);
+    margin-top: var(--space-20, 5rem);
+  }
+  
+  .footer-top-border {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(59, 130, 246, 0.5), transparent);
+  }
+  
+  .footer-content {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-10, 2.5rem);
+    max-width: var(--container-max-width, 1200px);
+    margin: 0 auto;
+    padding: 0 var(--space-4, 1rem);
+  }
+  
+  @media (min-width: 768px) {
+    .footer-content {
+      flex-direction: row;
+      justify-content: space-between;
+    }
+  }
+  
+  .footer-brand {
+    max-width: 320px;
+  }
+  
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2, 0.5rem);
+    text-decoration: none;
+    color: var(--color-text-primary, #fff);
+    margin-bottom: var(--space-4, 1rem);
+  }
+  
+  .shield-icon {
+    color: var(--color-accent, #3b82f6);
+  }
+  
+  .wordmark {
+    font-weight: 700;
+    font-size: 1.25rem;
+    letter-spacing: -0.025em;
+  }
+  
+  .privacy-statement {
+    color: var(--color-text-secondary, #a1a1aa);
+    font-size: 0.9375rem;
+    line-height: 1.6;
+  }
+  
+  .footer-columns {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-10, 2.5rem);
+  }
+  
+  @media (min-width: 768px) {
+    .footer-columns {
+      gap: var(--space-16, 4rem);
+    }
+  }
+  
+  .col-title {
+    color: var(--color-text-primary, #fff);
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: var(--space-4, 1rem);
+  }
+  
+  .col-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3, 0.75rem);
+  }
+  
+  .col-links a {
+    color: var(--color-text-secondary, #a1a1aa);
+    text-decoration: none;
+    font-size: 0.9375rem;
+    transition: color 0.2s ease;
+  }
+  
+  .col-links a:hover {
+    color: var(--color-accent, #3b82f6);
+  }
+  
+  .footer-bottom {
+    max-width: var(--container-max-width, 1200px);
+    margin: 0 auto;
+    padding: var(--space-8, 2rem) var(--space-4, 1rem) 0;
+    margin-top: var(--space-8, 2rem);
+    border-top: 1px solid var(--color-border, rgba(255,255,255,0.1));
+    text-align: center;
+  }
+  
+  .copyright {
+    color: var(--color-text-muted, #71717a);
+    font-size: 0.875rem;
+  }
+</style>

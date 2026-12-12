@@ -1,0 +1,26 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/astro/Header.astro';
+import Footer from '../components/astro/Footer.astro';
+import RedactionApp from '../components/react/RedactionApp';
+import '../styles/app.css';
+---
+<Layout title='Redact PDF Online — Free & Secure' description='Redact sensitive information from PDFs directly in your browser. No upload required. True permanent redaction.'>
+  <Header />
+  <main class='app-page'>
+    <RedactionApp client:only="react" />
+  </main>
+</Layout>
+
+<script>
+  // Only register the PWA worker in production builds. In dev it cache-first
+  // serves /app and can leave the editor stuck on a broken stale bundle.
+  if (import.meta.env.PROD && 'serviceWorker' in navigator) {
+    navigator.serviceWorker.register('/sw.js').catch(() => {});
+  } else if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.getRegistrations?.().then((regs) => {
+      regs.forEach((reg) => reg.unregister());
+    }).catch(() => {});
+  }
+</script>
+
